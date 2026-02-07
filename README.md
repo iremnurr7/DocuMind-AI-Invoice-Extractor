@@ -41,9 +41,6 @@
 4.  **Enter API Key:**
     The app will ask for your Google Gemini API Key in the sidebar settings.
 
-## 📸 Screenshots
-
-*(You can add a screenshot of your app here later)*
 
 ## 🤝 Freelance Services
 
@@ -51,4 +48,5 @@ I build custom AI automation tools for businesses.
 **Check out my services on Fiverr:** [https://www.fiverr.com/s/995EQxd](https://www.fiverr.com/s/995EQxd)
 
 ---
+
 *Developed by İrem Nur*
